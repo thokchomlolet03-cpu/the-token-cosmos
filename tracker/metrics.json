@@ -30,56 +30,56 @@
       "sha": "b6f2d84",
       "status": "success",
       "timestamp": "2026-08-19T00:39:08Z",
-      "duration": "0m 50s"
+      "duration": "171495m 45s"
     },
     {
       "id": "32201510353",
       "sha": "a836394",
       "status": "success",
       "timestamp": "2026-08-19T00:30:34Z",
-      "duration": "0m 51s"
+      "duration": "171502m 35s"
     },
     {
       "id": "32200447235",
       "sha": "6b41cbc",
       "status": "success",
       "timestamp": "2026-08-19T00:14:10Z",
-      "duration": "1m 4s"
+      "duration": "171515m 46s"
     },
     {
       "id": "32107889208",
       "sha": "94bb346",
       "status": "success",
       "timestamp": "2026-08-18T06:39:52Z",
-      "duration": "1m 1s"
+      "duration": "171677m 15s"
     },
     {
       "id": "32106663570",
       "sha": "9da5789",
       "status": "success",
       "timestamp": "2026-08-18T06:22:42Z",
-      "duration": "1m 4s"
+      "duration": "171688m 23s"
     },
     {
       "id": "32103916349",
       "sha": "38938a5",
       "status": "success",
       "timestamp": "2026-08-18T05:42:27Z",
-      "duration": "1m 1s"
+      "duration": "171714m 57s"
     },
     {
       "id": "32103080014",
       "sha": "9916e7e",
       "status": "success",
       "timestamp": "2026-08-18T05:29:30Z",
-      "duration": "1m 3s"
+      "duration": "171724m 15s"
     },
     {
       "id": "32102790309",
       "sha": "9916e7e",
       "status": "success",
       "timestamp": "2026-08-18T05:25:02Z",
-      "duration": "1m 2s"
+      "duration": "171726m 49s"
     }
   ],
   "adrs": [
@@ -96,5 +96,5 @@
       "date": "2026-08-18"
     }
   ],
-  "lastUpdated": "2026-12-15T08:18:58.321367+00:00"
+  "lastUpdated": "2026-12-16T04:08:17.084121+00:00"
 }
